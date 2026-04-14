@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Mock server (too large, can be cloned separately)
+Redfish-Mockup-Server/
+
+# Logs
+*.log
+*.tmp
+
+# Test outputs
+test_output.json
+.mockup_pid
